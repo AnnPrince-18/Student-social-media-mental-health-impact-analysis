@@ -1,13 +1,13 @@
 # Student social media & mental health impact analysis
 An interactive Power BI dashboard that analyses the relationship between social media usage and students' mental health, exploring usage patterns, age groups, screen time and their potential impact on student well-being through data visualization.
 
-##📌 Project Overview
+## 📌 Project Overview
 
 Student Social Media & Mental Health Impact Analysis is a data analytics project developed using Microsoft Power BI to explore the relationship between social media usage patterns and students' mental well-being.
 
 The project uses student-related data to examine social media habits, screen time, age groups and mental health indicators. Through data cleaning, transformation and interactive visualizations, the dashboard presents meaningful insights into how digital media usage may be associated with students' well-being.
 
-##🎯 Project Objectives
+## 🎯 Project Objectives
 
 - Analyse students' social media usage patterns.
 - Explore screen time and usage frequency.
@@ -16,7 +16,7 @@ The project uses student-related data to examine social media habits, screen tim
 - Identify trends and patterns using interactive visualizations.
 - Present analytical findings through an interactive dashboard
 
-##🗂️ Dataset
+## 🗂️ Dataset
 
 Source: Kaggle
 
@@ -27,7 +27,7 @@ https://www.kaggle.com/datasets/shivasingh4945/student-social-media-and-mental-h
 
 The dataset provides information related to students' social media usage and mental health, supporting the exploration of digital habits and student well-being
 
-##📊 Dashboard Features
+## 📊 Dashboard Features
 
 - Social Media Usage Analysis: Explores students' social media habits and usage patterns.
 - Screen Time Analysis: Examines screen time distribution and usage trends.
@@ -35,7 +35,7 @@ The dataset provides information related to students' social media usage and men
 - Mental Health Insights: Explores mental health indicators in relation to social media usage.
 - Interactive Visualizations: Provides filters and charts for exploring different aspects of the dataset.
 
-##🛠️ Tools & Technologies
+## 🛠️ Tools & Technologies
 
 - Microsoft Power BI
 - Power Query
@@ -44,7 +44,7 @@ The dataset provides information related to students' social media usage and men
 - Data Modelling
 - Data Visualization
 
-##⚙️ Project Workflow
+## ⚙️ Project Workflow
 
 1. Dataset collection from Kaggle.
 2. Data importing and exploration.
@@ -54,7 +54,7 @@ The dataset provides information related to students' social media usage and men
 6. Creation of interactive charts, KPIs and visualizations.
 7. Dashboard development and analysis
 
-##💡 Key Learning Outcomes
+## 💡 Key Learning Outcomes
 
 - Gained practical experience in data analytics and business intelligence.
 - Developed skills in data cleaning and transformation.
@@ -63,6 +63,6 @@ The dataset provides information related to students' social media usage and men
 - Explored relationships and patterns within student-related datasets.
 - Developed an interactive dashboard to communicate analytical findings.
 
-##📌 Project Outcome
+## 📌 Project Outcome
 
 Developed an interactive Power BI dashboard to analyse student social media usage and explore its association with mental health indicators. The dashboard transforms raw data into meaningful visual insights, supporting a better understanding of students' digital habits and well-being
